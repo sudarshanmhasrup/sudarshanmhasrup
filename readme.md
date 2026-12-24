@@ -8,10 +8,49 @@
 
 ### Open Source
 
-- [Localina](https://github.com/sudarshanmhasrup/localina): A Kotlin Multiplatform library that supports real-time
-  locale updates in your Compose Multiplatform app.
-- [Splashify](https://github.com/sudarshanmhasrup/splashify): A Kotlin Multiplatform library for effortless,
-  customizable splash screens in Compose Multiplatform desktop apps.
+<table>
+    <tr>
+        <td width="33%" valign="top">
+            <a href="https://github.com/sudarshanmhasrup/localina">
+                <picture>
+                    <source media="(prefers-color-scheme: dark)" srcset="/assets/localina-dark.svg" />
+                    <source media="(prefers-color-scheme: light)" srcset="/assets/localina-light.svg" />
+                    <img alt="A phone switching between Hello, Namaste and Hola" width="100%" src="/assets/localina-dark.svg" />
+                </picture>
+            </a>
+            <br/>
+            <a href="https://github.com/sudarshanmhasrup/localina"><b>Localina</b></a>
+            <br/>
+            Change your app’s language without restarting it.
+        </td>
+        <td width="33%" valign="top">
+            <a href="https://github.com/sudarshanmhasrup/splashify">
+                <picture>
+                    <source media="(prefers-color-scheme: dark)" srcset="/assets/splashify-dark.svg" />
+                    <source media="(prefers-color-scheme: light)" srcset="/assets/splashify-light.svg" />
+                    <img alt="A desktop window showing a splash screen while it loads" width="100%" src="/assets/splashify-dark.svg" />
+                </picture>
+            </a>
+            <br/>
+            <a href="https://github.com/sudarshanmhasrup/splashify"><b>Splashify</b></a>
+            <br/>
+            Add a splash screen to your desktop app.
+        </td>
+        <td width="33%" valign="top">
+            <a href="https://github.com/sudarshanmhasrup/habita">
+                <picture>
+                    <source media="(prefers-color-scheme: dark)" srcset="/assets/habita-dark.svg" />
+                    <source media="(prefers-color-scheme: light)" srcset="/assets/habita-light.svg" />
+                    <img alt="Four tiles: routine, gym, food and money" width="100%" src="/assets/habita-dark.svg" />
+                </picture>
+            </a>
+            <br/>
+            <a href="https://github.com/sudarshanmhasrup/habita"><b>Habita</b></a>
+            <br/>
+            One app for your routine, gym, food and money.
+        </td>
+    </tr>
+</table>
 
 ### Technology Stack
 
