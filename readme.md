@@ -54,122 +54,43 @@
 
 ### Technology Stack
 
-#### Mobile App Development
-
 <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="/assets/kotlin-multiplatform-logo-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="/assets/kotlin-multiplatform-logo-light.svg" />
-    <img alt="Kotlin Multiplatform" height="88" src="/assets/kotlin-multiplatform-logo-dark.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="/assets/stack-kotlin-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="/assets/stack-kotlin-light.svg" />
+    <img alt="Kotlin" height="104" src="/assets/stack-kotlin-dark.svg" />
 </picture>
-
 <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="/assets/compose-multiplatform-logo-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="/assets/compose-multiplatform-logo-light.svg" />
-    <img alt="Compose Multiplatform" height="88" src="/assets/compose-multiplatform-logo-dark.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="/assets/stack-compose-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="/assets/stack-compose-light.svg" />
+    <img alt="Compose" height="104" src="/assets/stack-compose-dark.svg" />
 </picture>
-
 <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="/assets/kotlin-logo-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="/assets/kotlin-logo-light.svg" />
-    <img alt="Kotlin" height="88" src="/assets/kotlin-logo-dark.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="/assets/stack-android-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="/assets/stack-android-light.svg" />
+    <img alt="Android" height="104" src="/assets/stack-android-dark.svg" />
 </picture>
-
 <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="/assets/jetpack-compose-logo-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="/assets/jetpack-compose-logo-light.svg" />
-    <img alt="Jetpack Compose" height="88" src="/assets/jetpack-compose-logo-dark.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="/assets/stack-swift-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="/assets/stack-swift-light.svg" />
+    <img alt="Swift" height="104" src="/assets/stack-swift-dark.svg" />
 </picture>
-
 <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="/assets/swift-logo-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="/assets/swift-logo-light.svg" />
-    <img alt="Swift" height="88" src="/assets/swift-logo-dark.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="/assets/stack-ktor-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="/assets/stack-ktor-light.svg" />
+    <img alt="Ktor" height="104" src="/assets/stack-ktor-dark.svg" />
 </picture>
-
 <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="/assets/swift-ui-logo-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="/assets/swift-ui-logo-light.svg" />
-    <img alt="SwiftUI" height="88" src="/assets/swift-ui-logo-dark.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="/assets/stack-springboot-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="/assets/stack-springboot-light.svg" />
+    <img alt="Spring Boot" height="104" src="/assets/stack-springboot-dark.svg" />
 </picture>
-
-#### Backend Development
-
 <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="/assets/ktor-logo-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="/assets/ktor-logo-light.svg" />
-    <img alt="Ktor" height="88" src="/assets/ktor-logo-dark.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="/assets/stack-postgresql-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="/assets/stack-postgresql-light.svg" />
+    <img alt="PostgreSQL" height="104" src="/assets/stack-postgresql-dark.svg" />
 </picture>
-
 <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="/assets/spring-boot-logo-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="/assets/spring-boot-logo-light.svg" />
-    <img alt="Spring Boot" height="88" src="/assets/spring-boot-logo-dark.svg" />
-</picture>
-
-<picture>
-    <source media="(prefers-color-scheme: dark)" srcset="/assets/postgresql-logo-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="/assets/postgresql-logo-light.svg" />
-    <img alt="PostgreSQL" height="88" src="/assets/postgresql-logo-dark.svg" />
-</picture>
-
-<picture>
-    <source media="(prefers-color-scheme: dark)" srcset="/assets/firebase-logo-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="/assets/firebase-logo-light.svg" />
-    <img alt="Firebase" height="88" src="/assets/firebase-logo-dark.svg" />
-</picture>
-
-#### Tools and IDEs
-
-<picture>
-    <source media="(prefers-color-scheme: dark)" srcset="/assets/android-studio-logo-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="/assets/android-studio-logo-light.svg" />
-    <img alt="Android Studio" height="88" src="/assets/android-studio-logo-dark.svg">
-</picture>
-
-<picture>
-    <source media="(prefers-color-scheme: dark)" srcset="/assets/xcode-logo-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="/assets/xcode-logo-light.svg" />
-    <img alt="Xcode" height="88" src="/assets/xcode-logo-dark.svg">
-</picture>
-
-<picture>
-    <source media="(prefers-color-scheme: dark)" srcset="/assets/intellij-idea-logo-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="/assets/intellij-idea-logo-light.svg" />
-    <img alt="IntelliJ IDEA" height="88" src="/assets/intellij-idea-logo-dark.svg">
-</picture>
-
-<picture>
-    <source media="(prefers-color-scheme: dark)" srcset="/assets/webstorm-logo-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="/assets/webstorm-logo-light.svg" />
-    <img alt="WebStorm" height="88" src="/assets/webstorm-logo-dark.svg">
-</picture>
-
-<picture>
-    <source media="(prefers-color-scheme: dark)" srcset="/assets/figma-logo-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="/assets/figma-logo-light.svg" />
-    <img alt="Figma" height="88" src="/assets/figma-logo-dark.svg">
-</picture>
-
-<picture>
-    <source media="(prefers-color-scheme: dark)" srcset="/assets/vscode-logo-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="/assets/vscode-logo-light.svg" />
-    <img alt="VS Code" height="88" src="/assets/vscode-logo-dark.svg">
-</picture>
-
-<picture>
-    <source media="(prefers-color-scheme: dark)" srcset="/assets/gradle-logo-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="/assets/gradle-logo-light.svg" />
-    <img alt="Gradle" height="88" src="/assets/gradle-logo-dark.svg">
-</picture>
-
-<picture>
-    <source media="(prefers-color-scheme: dark)" srcset="/assets/postman-logo-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="/assets/postman-logo-light.svg" />
-    <img alt="Postman" height="88" src="/assets/postman-logo-dark.svg" />
-</picture>
-
-<picture>
-    <source media="(prefers-color-scheme: dark)" srcset="/assets/git-logo-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="/assets/git-logo-light.svg" />
-    <img alt="Git" height="88" src="/assets/git-logo-dark.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="/assets/stack-firebase-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="/assets/stack-firebase-light.svg" />
+    <img alt="Firebase" height="104" src="/assets/stack-firebase-dark.svg" />
 </picture>
