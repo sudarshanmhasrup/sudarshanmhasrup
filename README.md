@@ -13,9 +13,19 @@
         <td width="33%" valign="top">
             <a href="https://github.com/sudarshanmhasrup/localina">
                 <picture>
-                    <source media="(prefers-color-scheme: dark)" srcset="/assets/localina-dark.svg" />
-                    <source media="(prefers-color-scheme: light)" srcset="/assets/localina-light.svg" />
-                    <img alt="A phone switching between Hello, Namaste and Hola" width="100%" src="/assets/localina-dark.svg" />
+                    <source
+                        media="(prefers-color-scheme: dark)"
+                        srcset="/assets/localina-dark.svg"
+                    />
+                    <source
+                        media="(prefers-color-scheme: light)"
+                        srcset="/assets/localina-light.svg"
+                    />
+                    <img
+                        alt="A phone switching between Hello, Namaste and Hola"
+                        width="100%"
+                        src="/assets/localina-dark.svg"
+                    />
                 </picture>
             </a>
             <br/>
@@ -26,9 +36,19 @@
         <td width="33%" valign="top">
             <a href="https://github.com/sudarshanmhasrup/splashify">
                 <picture>
-                    <source media="(prefers-color-scheme: dark)" srcset="/assets/splashify-dark.svg" />
-                    <source media="(prefers-color-scheme: light)" srcset="/assets/splashify-light.svg" />
-                    <img alt="A desktop window showing a splash screen while it loads" width="100%" src="/assets/splashify-dark.svg" />
+                    <source
+                        media="(prefers-color-scheme: dark)"
+                        srcset="/assets/splashify-dark.svg"
+                    />
+                    <source
+                        media="(prefers-color-scheme: light)"
+                        srcset="/assets/splashify-light.svg"
+                    />
+                    <img
+                        alt="A desktop window showing a splash screen while it loads"
+                        width="100%"
+                        src="/assets/splashify-dark.svg"
+                    />
                 </picture>
             </a>
             <br/>
@@ -40,8 +60,15 @@
             <a href="https://github.com/sudarshanmhasrup/habita">
                 <picture>
                     <source media="(prefers-color-scheme: dark)" srcset="/assets/habita-dark.svg" />
-                    <source media="(prefers-color-scheme: light)" srcset="/assets/habita-light.svg" />
-                    <img alt="Four tiles: routine, gym, food and money" width="100%" src="/assets/habita-dark.svg" />
+                    <source
+                        media="(prefers-color-scheme: light)"
+                        srcset="/assets/habita-light.svg"
+                    />
+                    <img
+                        alt="Four tiles: routine, gym, food and money"
+                        width="100%"
+                        src="/assets/habita-dark.svg"
+                    />
                 </picture>
             </a>
             <br/>
