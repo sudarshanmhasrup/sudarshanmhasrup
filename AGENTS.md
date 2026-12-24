@@ -7,6 +7,7 @@ website (`index.html`). Read it before changing anything. Update it only when a 
 - If it goes out of date, it doesn't go on: no job history, star counts or version numbers.
 - Pictures live in `assets/`, in pixel style, always as a pair: `name-dark.svg` and
   `name-light.svg`.
+- Format every SVG with the JetBrains formatter (Reformat Code), never leave it on one line.
 - Delete a picture when nothing uses it anymore.
 - Markdown file names are uppercase: `README.md`, `AGENTS.md`.
 - Keep every line within 100 columns, except tables, long links and generated SVG files.
